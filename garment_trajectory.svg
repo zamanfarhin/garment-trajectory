@@ -1,0 +1,44 @@
+<svg viewBox="0 0 980 620" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+<rect width="980" height="620" fill="#fafaf8"/>
+<text x="70" y="34" font-size="19" fill="#1a1a1a" font-weight="600">Global Apparel Export Share, 2025-2045</text>
+<text x="70" y="54" font-size="12.5" fill="#6b6b6b">Solid: baseline trajectory   ·   Dashed: Bangladesh education &amp; infrastructure investment scenario</text>
+<line x1="70" y1="540.0" x2="760" y2="540.0" stroke="#e3e1da" stroke-width="1"/>
+<text x="60" y="544.0" font-size="11" fill="#8a8a8a" text-anchor="end">0.0%</text>
+<line x1="70" y1="446.0" x2="760" y2="446.0" stroke="#e3e1da" stroke-width="1"/>
+<text x="60" y="450.0" font-size="11" fill="#8a8a8a" text-anchor="end">1.8%</text>
+<line x1="70" y1="352.0" x2="760" y2="352.0" stroke="#e3e1da" stroke-width="1"/>
+<text x="60" y="356.0" font-size="11" fill="#8a8a8a" text-anchor="end">3.5%</text>
+<line x1="70" y1="258.0" x2="760" y2="258.0" stroke="#e3e1da" stroke-width="1"/>
+<text x="60" y="262.0" font-size="11" fill="#8a8a8a" text-anchor="end">5.3%</text>
+<line x1="70" y1="164.0" x2="760" y2="164.0" stroke="#e3e1da" stroke-width="1"/>
+<text x="60" y="168.0" font-size="11" fill="#8a8a8a" text-anchor="end">7.1%</text>
+<line x1="70" y1="70.0" x2="760" y2="70.0" stroke="#e3e1da" stroke-width="1"/>
+<text x="60" y="74.0" font-size="11" fill="#8a8a8a" text-anchor="end">8.8%</text>
+<text x="70.0" y="562" font-size="11" fill="#8a8a8a" text-anchor="middle">2025</text>
+<text x="242.5" y="562" font-size="11" fill="#8a8a8a" text-anchor="middle">2030</text>
+<text x="415.0" y="562" font-size="11" fill="#8a8a8a" text-anchor="middle">2035</text>
+<text x="587.5" y="562" font-size="11" fill="#8a8a8a" text-anchor="middle">2040</text>
+<text x="760.0" y="562" font-size="11" fill="#8a8a8a" text-anchor="middle">2045</text>
+<line x1="70" y1="540" x2="760" y2="540" stroke="#c9c7bd" stroke-width="1"/>
+<path d="M 70.0,120.4 104.5,147.6 L 139.0,171.3 L 173.5,192.1 L 208.0,210.5 L 242.5,226.7 L 277.0,241.2 L 311.5,254.1 L 346.0,265.8 L 380.5,276.3 L 415.0,285.8 L 449.5,294.6 L 484.0,302.6 L 518.5,310.0 L 553.0,316.9 L 587.5,323.4 L 622.0,329.5 L 656.5,335.2 L 691.0,340.6 L 725.5,345.7 L 760.0,350.4 L" fill="none" stroke="#2b6f5a" stroke-width="2.5" stroke-opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 70.0,120.4 104.5,146.7 L 139.0,168.9 L 173.5,187.6 L 208.0,203.2 L 242.5,216.4 L 277.0,227.3 L 311.5,236.4 L 346.0,243.9 L 380.5,250.1 L 415.0,255.2 L 449.5,259.4 L 484.0,262.9 L 518.5,265.7 L 553.0,268.1 L 587.5,270.2 L 622.0,272.0 L 656.5,273.6 L 691.0,275.1 L 725.5,276.3 L 760.0,277.4 L" fill="none" stroke="#2b6f5a" stroke-width="2.5" stroke-opacity="0.95" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6,4"/>
+<path d="M 70.0,194.7 104.5,202.5 L 139.0,208.0 L 173.5,211.4 L 208.0,213.2 L 242.5,213.5 L 277.0,212.6 L 311.5,210.7 L 346.0,208.0 L 380.5,204.6 L 415.0,200.7 L 449.5,196.3 L 484.0,191.5 L 518.5,186.5 L 553.0,181.3 L 587.5,175.9 L 622.0,170.4 L 656.5,164.8 L 691.0,159.1 L 725.5,154.1 L 760.0,149.6 L" fill="none" stroke="#5a4a8f" stroke-width="2.5" stroke-opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 70.0,194.7 104.5,202.8 L 139.0,208.9 L 173.5,213.1 L 208.0,215.9 L 242.5,217.5 L 277.0,218.1 L 311.5,217.8 L 346.0,216.8 L 380.5,215.3 L 415.0,213.3 L 449.5,211.0 L 484.0,208.3 L 518.5,205.5 L 553.0,202.4 L 587.5,199.2 L 622.0,195.8 L 656.5,192.4 L 691.0,188.8 L 725.5,185.7 L 760.0,183.1 L" fill="none" stroke="#5a4a8f" stroke-width="2.5" stroke-opacity="0.95" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6,4"/>
+<path d="M 70.0,354.1 104.5,336.7 L 139.0,321.8 L 173.5,309.0 L 208.0,298.0 L 242.5,288.4 L 277.0,280.1 L 311.5,273.0 L 346.0,266.8 L 380.5,261.4 L 415.0,256.7 L 449.5,252.5 L 484.0,248.9 L 518.5,245.7 L 553.0,242.9 L 587.5,240.4 L 622.0,238.2 L 656.5,236.1 L 691.0,234.3 L 725.5,232.3 L 760.0,230.2 L" fill="none" stroke="#b06a2b" stroke-width="2.5" stroke-opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 70.0,354.1 104.5,337.1 L 139.0,322.7 L 173.5,310.7 L 208.0,300.6 L 242.5,292.2 L 277.0,285.3 L 311.5,279.6 L 346.0,274.9 L 380.5,271.0 L 415.0,267.9 L 449.5,265.5 L 484.0,263.5 L 518.5,261.9 L 553.0,260.7 L 587.5,259.8 L 622.0,259.1 L 656.5,258.5 L 691.0,258.1 L 725.5,257.5 L 760.0,256.7 L" fill="none" stroke="#b06a2b" stroke-width="2.5" stroke-opacity="0.95" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6,4"/>
+<path d="M 70.0,444.4 104.5,426.7 L 139.0,412.4 L 173.5,401.0 L 208.0,391.9 L 242.5,384.9 L 277.0,379.6 L 311.5,375.7 L 346.0,373.0 L 380.5,371.3 L 415.0,370.4 L 449.5,370.2 L 484.0,370.5 L 518.5,371.3 L 553.0,372.5 L 587.5,373.9 L 622.0,375.6 L 656.5,377.5 L 691.0,379.5 L 725.5,381.4 L 760.0,383.4 L" fill="none" stroke="#7a7a7a" stroke-width="2.5" stroke-opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 70.0,444.4 104.5,427.0 L 139.0,413.1 L 173.5,402.1 L 208.0,393.7 L 242.5,387.4 L 277.0,382.9 L 311.5,379.8 L 346.0,378.0 L 380.5,377.1 L 415.0,377.1 L 449.5,377.7 L 484.0,378.8 L 518.5,380.4 L 553.0,382.3 L 587.5,384.4 L 622.0,386.7 L 656.5,389.1 L 691.0,391.6 L 725.5,394.0 L 760.0,396.4 L" fill="none" stroke="#7a7a7a" stroke-width="2.5" stroke-opacity="0.95" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6,4"/>
+<line x1="784" y1="80.0" x2="808" y2="80.0" stroke="#2b6f5a" stroke-width="3"/>
+<text x="816" y="84.0" font-size="13" fill="#2a2a2a">Bangladesh</text>
+<text x="784" y="97.0" font-size="10.5" fill="#8a8a8a">7.9% -&gt; 3.6% (base) / 4.9% (edu)</text>
+<line x1="784" y1="114.0" x2="808" y2="114.0" stroke="#5a4a8f" stroke-width="3"/>
+<text x="816" y="118.0" font-size="13" fill="#2a2a2a">Vietnam</text>
+<text x="784" y="131.0" font-size="10.5" fill="#8a8a8a">6.5% -&gt; 7.3% (base) / 6.7% (edu)</text>
+<line x1="784" y1="148.0" x2="808" y2="148.0" stroke="#b06a2b" stroke-width="3"/>
+<text x="816" y="152.0" font-size="13" fill="#2a2a2a">India</text>
+<text x="784" y="165.0" font-size="10.5" fill="#8a8a8a">3.5% -&gt; 5.8% (base) / 5.3% (edu)</text>
+<line x1="784" y1="182.0" x2="808" y2="182.0" stroke="#7a7a7a" stroke-width="3"/>
+<text x="816" y="186.0" font-size="13" fill="#2a2a2a">Cambodia</text>
+<text x="784" y="199.0" font-size="10.5" fill="#8a8a8a">1.8% -&gt; 2.9% (base) / 2.7% (edu)</text>
+<text x="70" y="604" font-size="10" fill="#9a9a9a">Model: weighted competitiveness index (cost, tariff exposure, skill, infrastructure, automation vulnerability). Illustrative, not a forecast.</text>
+</svg>
